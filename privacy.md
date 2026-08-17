@@ -3,7 +3,7 @@ title: LoveLife Privacy Policy
 ---
 # LoveLife Privacy Policy
 
-**Last updated: 16 August 2026**
+**Last updated: 17 August 2026**
 **Effective: on first public release of LoveLife 1.0**
 
 ---
@@ -61,17 +61,36 @@ You choose what to put here. We store:
 - Gender, and the genders you want to be shown
 - A short bio (up to 500 characters)
 - Answers to profile prompts
-- Optional self-described attributes: religion, whether you want children,
-  ethnicity, and the kind of relationship you are looking for. Every one of these
-  is optional and can be left blank.
+- Optional self-described attributes: religion, political outlook, whether you
+  want children, ethnicity, the kind of relationship you are looking for, height,
+  education, languages you speak, star sign, pets, how you exercise, and whether
+  you smoke, drink, or use cannabis. Every one of these is optional and can be
+  left blank, and each one you fill in is shown on your profile and can be used
+  by other people as a matching filter.
 - 2 to 6 photos
 
-Some of these — religion and ethnicity in particular, and the fact that you are
-using a dating app at all — are treated as **special category / sensitive
-personal data** under GDPR and comparable laws. You provide them voluntarily and
+Some of these — religion, political outlook and ethnicity in particular, together
+with your smoking, drinking and cannabis answers, and the fact that you are using
+a dating app at all — are treated as **special category / sensitive personal
+data** under GDPR and comparable laws. You provide them voluntarily and
 we process them **on the basis of your explicit consent**, given when you choose
 to fill them in. You can remove any of them at any time by editing your profile,
 and you can withdraw consent entirely by deleting your account.
+
+### Voice intro (optional)
+
+You may record one short voice intro, up to about 20 seconds, which is stored as
+an audio file and played by people who view your profile. It is entirely
+optional; you can delete it at any time from Edit Profile, and deleting your
+account deletes it with everything else.
+
+**We do not listen to it, and we do not screen what you say.** Voice intros are
+checked automatically only for file size and format — there is no transcription
+and no automated review of the content. This is different from photos, which are
+screened for unsafe content before anyone sees them. Voice intros are moderated
+**reactively**: if someone reports a recording and we agree it breaks our rules,
+we remove it everywhere at once and may ban the account. If you would rather not
+publish audio, simply do not record one.
 
 ### Your preferences
 Minimum and maximum age, maximum distance, which genders you want to see, and any
@@ -125,6 +144,12 @@ your device settings and we stop sending them.
   profiles).
 - Boost periods you have started.
 - Your subscription status and expiry.
+- Whether you want the email digest (on by default; switch it off any time in
+  Settings → Notifications). If you leave it on, we may email you at your account
+  address about likes and matches you missed while you were away. The email
+  contains only your first name and counts — never message contents — and carries
+  no tracking pixel and no click tracking. Every digest tells you how to stop
+  them, and you can email rickx888@gmail.com to be switched off immediately.
 
 ### What we do **not** collect
 We want to be specific, because most dating apps cannot say this:
@@ -135,8 +160,10 @@ We want to be specific, because most dating apps cannot say this:
 - **No advertising, no ad networks, no ad identifiers (IDFA / GAID).**
 - **No tracking across other companies' apps or websites**, by us or by anyone on
   our behalf.
-- **No contact list, no calendar, no microphone, no health data, no browsing
-  history.**
+- **No contact list, no calendar, no health data, no browsing history.**
+- We use your microphone **only** while you are recording a voice intro, and only
+  if you record one. We never listen in the background and never record without
+  you holding the button.
 - We do not buy personal information about you from data brokers.
 
 ---
@@ -150,11 +177,16 @@ to anyone.** The image is sent to **Amazon Rekognition**, a service operated by
 Amazon Web Services, which returns labels indicating adult, suggestive, violent
 or otherwise unsafe content.
 
-- A photo that comes back with any such label is **rejected** and is never shown
-  to other users. You can still see it in your own photo grid, marked as rejected,
-  and delete it.
+- A photo whose labels fall into a category we refuse is **rejected** and is
+  never shown to other users. You can still see it in your own photo grid, marked
+  as rejected, and delete it.
 - A photo that comes back clean is **approved** and becomes visible.
 - Until a photo has been checked it stays pending and is shown to nobody.
+
+Automated screening rejects explicit nudity, violent or visually disturbing
+imagery, and hate symbols; images it cannot categorise confidently are held as
+pending for a person to look at, and ordinary swimwear or a drink in the picture
+are not on their own grounds for rejection.
 
 **If you submit a verification selfie**, the selfie and up to three of your
 approved profile photos are sent to **Amazon Rekognition's face comparison
@@ -166,7 +198,10 @@ it to recognise you anywhere else, and we do not share it with anyone.
 **Human review.** Automated screening is not the only check. Reports filed by
 users, and accounts flagged by them, are reviewed by a person on our team through
 an internal moderation console. A reviewer can see reported profiles, their
-photos and account status in order to act on a report, and can ban an account.
+photos, their voice intro, their account status, and the email address or phone
+number the account signed up with, in order to act on a report, and can ban an
+account. Every moderation action a reviewer takes is written to an internal audit
+log.
 
 **Your rights around automated decisions.** Photo approval and verification
 decisions are made automatically. If a photo or a verification is rejected and
@@ -196,7 +231,7 @@ We use your information to:
 | Purpose | Legal basis |
 |---|---|
 | Running the app and providing matches, chat and profile features | Performance of a contract (our Terms) |
-| Optional sensitive profile fields (religion, ethnicity), and dating-app use generally | Your explicit consent |
+| Optional sensitive profile fields (religion, political outlook, ethnicity, and the smoking/drinking/cannabis answers), and dating-app use generally | Your explicit consent |
 | Location processing | Your consent (device permission), and performance of the contract |
 | Photo moderation, verification, safety, anti-abuse, banning | Legitimate interests in keeping users safe, and our legal obligations for user-generated content |
 | Push notifications | Your consent (device permission) |
@@ -225,6 +260,7 @@ instructions and are not permitted to use it for their own purposes.
 | **Supabase** | Hosting, database, authentication, photo storage, realtime chat | United States |
 | **Amazon Web Services (Rekognition)** | Automated photo screening and verification face comparison | United States |
 | **Expo (Expo Application Services)** | Delivery of push notifications | United States |
+| **Resend** | Sending the optional email digest about activity you missed | United States |
 | **Twilio** | Sending your SMS sign-in code | United States |
 | **Apple, Google** | Sign-in, app distribution, and in-app purchase processing | United States |
 | **RevenueCat** | Recording which subscription you hold and when it expires | United States |
@@ -270,6 +306,7 @@ Clauses** with our providers.
 | Verification selfies and their decisions | Until you delete your account |
 | Push token | Until you delete your account or turn notifications off |
 | Reports you filed, and reports about you | Deleted with your account, **except** that a record of a moderation decision (for example a ban) is kept without your profile data, so that a banned user cannot simply come back |
+| Internal rate-limit counters | A per-day count of automated requests made for your account. It holds **no content** — just your account identifier, a date and a number — and is operational accounting rather than a record of what you did |
 | Backups | Deleted data may persist in encrypted backups for a short period before those backups roll over |
 
 ---
@@ -278,10 +315,19 @@ Clauses** with our providers.
 
 ### Deleting your account — you can do this yourself, right now
 **Settings → Delete account.** It asks you to confirm, and then permanently
-deletes your profile, photos, matches, messages, swipes, preferences, blocks,
-reports, subscription record, boosts and verification submissions.
+deletes your profile, photos, voice intro, matches, messages, swipes,
+preferences, blocks, reports, subscription record, boosts and verification
+submissions.
 
 You do not have to email us, justify it, or wait.
+
+**If you cannot sign in**, the same instructions — and the email route for
+getting an account deleted when you have lost access to it — are published on a
+public web page you can reach without an account:
+**https://citylifevending.github.io/lovelife-legal/delete-account**. You
+can also email **rickx888@gmail.com** from the address on your account and ask us
+to delete it; we verify the request really comes from you and complete it within
+30 days.
 
 ### Other rights
 Depending on where you live, you have some or all of the following rights. GDPR

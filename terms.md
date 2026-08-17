@@ -3,7 +3,7 @@ title: LoveLife Terms of Service
 ---
 # LoveLife Terms of Service
 
-**Last updated: 16 August 2026**
+**Last updated: 17 August 2026**
 **Effective: on first public release of LoveLife 1.0**
 
 ---
@@ -15,7 +15,7 @@ These Terms of Service ("Terms") are a binding agreement between you and
 application.
 
 By creating an account or using LoveLife you accept these Terms and our
-[Privacy Policy](./privacy-policy.md). **If you do not agree, do not use
+[Privacy Policy](https://citylifevending.github.io/lovelife-legal/privacy). **If you do not agree, do not use
 LoveLife.**
 
 Contact: **rickx888@gmail.com**
@@ -92,6 +92,13 @@ and, depending on severity, gets you banned.
 - Every profile photo is screened automatically before anyone can see it, and a
   photo that fails screening is never shown. Screening is not a licence to try —
   attempting to upload prohibited content is itself a breach.
+- **These rules apply to your voice intro exactly as they apply to your photos
+  and your messages.** Voice intros are **not** screened automatically for what
+  they contain — we rely on you to follow these rules and on other members to
+  report recordings that do not. A voice intro containing sexual content, hate
+  speech, harassment, threats, solicitation, or contact details for another
+  platform will be removed on report, and repeat or serious breaches will get the
+  account banned.
 
 ### No scams, spam, or solicitation
 - No prostitution, escorting, sugar-dating arrangements, or trafficking of any
@@ -114,8 +121,8 @@ and, depending on severity, gets you banned.
 
 ## 5. Your content
 
-You keep ownership of the photos, bio, prompt answers, and messages you put on
-LoveLife.
+You keep ownership of the photos, voice intro, bio, prompt answers, and messages
+you put on LoveLife.
 
 You grant us a **worldwide, non-exclusive, royalty-free licence** to host, store,
 copy, reformat, and display that content **only to operate LoveLife** — that is,
